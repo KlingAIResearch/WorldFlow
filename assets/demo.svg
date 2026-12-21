@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="28" viewBox="0 0 121 28" role="img" aria-label="Demo Video">
+  <title>Demo Video</title>
+  <rect width="121" height="28" fill="#6553A6"/>
+  <rect width="28" height="28" fill="#243746"/>
+  <g transform="translate(6 6)" fill="none" stroke="#fff" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"><circle cx="8" cy="8" r="6.65"/><path d="M6.6 5.5v5L11 8Z" stroke="white" stroke-width=".8" fill="white"/></g>
+  <text x="74.5" y="18" text-anchor="middle" fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="10.7" font-weight="700" letter-spacing=".8" textLength="80" lengthAdjust="spacingAndGlyphs">DEMO VIDEO</text>
+</svg>

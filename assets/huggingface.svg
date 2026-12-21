@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="28" viewBox="0 0 132 28" role="img" aria-label="Hugging Face">
+  <title>Hugging Face</title>
+  <rect width="132" height="28" fill="#946013"/>
+  <rect width="28" height="28" fill="#243746"/>
+  <g transform="translate(6 6)" fill="none" stroke="#fff" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round"><path d="M8 1.25v9m-3.5-3.5L8 10.25l3.5-3.5M1.75 10.5v3.25h12.5V10.5"/></g>
+  <text x="80" y="18" text-anchor="middle" fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="10.7" font-weight="700" letter-spacing=".8" textLength="87" lengthAdjust="spacingAndGlyphs">HUGGING FACE</text>
+</svg>
