@@ -19,6 +19,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2612.35523"><img src="assets/arxiv.svg" alt="arXiv"></a>
+  <a href="https://huggingface.co/papers/2612.35523"><img src="assets/daily-paper.svg" alt="Hugging Face Daily Paper"></a>
   <a href="https://tianxingwu.github.io/pages/WorldFlow/"><img src="assets/project.svg" alt="Project Page"></a>
   <a href="https://huggingface.co/TianxingWu/WorldFlow"><img src="assets/huggingface.svg" alt="Hugging Face"></a>
   <a href="https://tianxingwu.github.io/pages/WorldFlow/#video"><img src="assets/demo.svg" alt="Demo Video"></a>
